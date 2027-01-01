@@ -1,0 +1,101 @@
+incident_id,date,incident_type,severity,source,status,response_hours
+SEC2001,2026-04-09,Access Anomaly,Medium,Network,Resolved,42.3
+SEC2002,2026-08-04,Phishing,Medium,Endpoint,Resolved,26.5
+SEC2003,2026-09-14,Phishing,Medium,Email,Resolved,45.5
+SEC2004,2026-11-27,Malware Alert,Critical,Network,Investigating,33.9
+SEC2005,2026-07-27,Suspicious Email,Critical,Endpoint,Resolved,26.6
+SEC2006,2026-07-07,Access Anomaly,Medium,Email,Resolved,37.1
+SEC2007,2026-07-11,Access Anomaly,High,Email,Resolved,34.9
+SEC2008,2026-10-19,Vulnerability,Critical,Endpoint,Resolved,25.9
+SEC2009,2026-06-11,Access Anomaly,Critical,Identity,Resolved,41.8
+SEC2010,2026-12-08,Access Anomaly,Critical,Endpoint,Resolved,2.3
+SEC2011,2026-12-16,Vulnerability,Critical,Identity,Investigating,38.1
+SEC2012,2026-11-05,Suspicious Email,Low,Endpoint,Investigating,46.3
+SEC2013,2026-06-28,Phishing,Critical,Email,Investigating,43.7
+SEC2014,2026-01-24,Malware Alert,Critical,Endpoint,Contained,22.6
+SEC2015,2026-05-11,Access Anomaly,Critical,Email,Resolved,40.9
+SEC2016,2026-09-13,Failed Logins,Critical,Cloud,Contained,29.7
+SEC2017,2026-04-21,Vulnerability,High,Endpoint,Investigating,4.5
+SEC2018,2026-02-25,Vulnerability,Low,Identity,Contained,33.4
+SEC2019,2026-01-02,Failed Logins,Low,Network,Resolved,18.1
+SEC2020,2026-03-08,Access Anomaly,Critical,Cloud,Investigating,38.1
+SEC2021,2026-03-06,Phishing,Critical,Cloud,Investigating,11.7
+SEC2022,2026-10-05,Malware Alert,Critical,Network,Resolved,12.4
+SEC2023,2026-01-26,Suspicious Email,High,Cloud,Contained,3.7
+SEC2024,2026-06-19,Failed Logins,Critical,Network,Resolved,40.6
+SEC2025,2026-04-13,Suspicious Email,Low,Endpoint,Resolved,27.5
+SEC2026,2026-10-10,Vulnerability,High,Email,Investigating,19.1
+SEC2027,2026-01-19,Vulnerability,Low,Cloud,Investigating,23.9
+SEC2028,2026-05-25,Malware Alert,High,Endpoint,Investigating,9.3
+SEC2029,2026-05-22,Vulnerability,Medium,Email,Investigating,31.1
+SEC2030,2026-05-26,Suspicious Email,Low,Cloud,Resolved,35.2
+SEC2031,2026-02-10,Failed Logins,Critical,Endpoint,Contained,6.5
+SEC2032,2026-09-12,Access Anomaly,High,Endpoint,Resolved,43.9
+SEC2033,2026-08-26,Failed Logins,High,Email,Resolved,46.2
+SEC2034,2026-03-25,Malware Alert,Critical,Cloud,Resolved,4.5
+SEC2035,2026-07-01,Failed Logins,Low,Identity,Resolved,32.4
+SEC2036,2026-11-09,Access Anomaly,Critical,Network,Contained,32.5
+SEC2037,2026-08-01,Access Anomaly,High,Cloud,Contained,31.2
+SEC2038,2026-11-27,Suspicious Email,High,Identity,Contained,6.9
+SEC2039,2026-01-10,Suspicious Email,Low,Email,Contained,42.6
+SEC2040,2026-03-13,Suspicious Email,High,Cloud,Resolved,28.3
+SEC2041,2026-12-05,Suspicious Email,Low,Identity,Investigating,19.7
+SEC2042,2026-05-02,Vulnerability,High,Endpoint,Resolved,21.5
+SEC2043,2026-04-28,Failed Logins,Low,Network,Investigating,43.3
+SEC2044,2026-11-12,Phishing,Critical,Network,Contained,46.5
+SEC2045,2026-08-03,Vulnerability,Medium,Cloud,Contained,2.6
+SEC2046,2026-06-08,Malware Alert,Medium,Email,Investigating,10.1
+SEC2047,2026-04-27,Malware Alert,High,Endpoint,Investigating,0.3
+SEC2048,2026-03-05,Access Anomaly,High,Endpoint,Contained,31.8
+SEC2049,2026-01-05,Phishing,High,Endpoint,Investigating,15.7
+SEC2050,2026-03-09,Phishing,Medium,Identity,Investigating,5.6
+SEC2051,2026-02-16,Suspicious Email,High,Cloud,Investigating,5.4
+SEC2052,2026-09-08,Access Anomaly,Low,Cloud,Resolved,22.1
+SEC2053,2026-01-02,Suspicious Email,Critical,Identity,Investigating,5.4
+SEC2054,2026-12-15,Phishing,Low,Network,Investigating,7.3
+SEC2055,2026-03-09,Access Anomaly,High,Identity,Investigating,25.6
+SEC2056,2026-08-17,Access Anomaly,Critical,Email,Investigating,5.7
+SEC2057,2026-11-21,Access Anomaly,Medium,Identity,Resolved,42.7
+SEC2058,2026-07-11,Suspicious Email,Critical,Identity,Investigating,4.7
+SEC2059,2026-07-11,Vulnerability,High,Network,Contained,33.0
+SEC2060,2026-08-03,Phishing,Low,Email,Resolved,4.8
+SEC2061,2026-12-12,Malware Alert,Low,Cloud,Investigating,27.0
+SEC2062,2026-11-04,Suspicious Email,High,Identity,Investigating,2.7
+SEC2063,2026-05-20,Failed Logins,High,Email,Investigating,24.5
+SEC2064,2026-03-22,Suspicious Email,Medium,Email,Resolved,40.6
+SEC2065,2026-06-04,Failed Logins,Medium,Identity,Investigating,46.8
+SEC2066,2026-10-20,Vulnerability,Low,Cloud,Investigating,39.8
+SEC2067,2026-05-01,Malware Alert,High,Network,Resolved,17.0
+SEC2068,2026-03-28,Malware Alert,Critical,Email,Contained,35.6
+SEC2069,2026-01-03,Vulnerability,Medium,Identity,Resolved,21.9
+SEC2070,2026-03-12,Failed Logins,High,Cloud,Investigating,4.3
+SEC2071,2026-01-05,Malware Alert,Low,Email,Resolved,21.4
+SEC2072,2026-07-16,Access Anomaly,Critical,Identity,Resolved,10.5
+SEC2073,2026-09-04,Failed Logins,Critical,Email,Resolved,32.6
+SEC2074,2026-10-16,Access Anomaly,High,Email,Contained,19.1
+SEC2075,2026-10-02,Phishing,Medium,Network,Contained,36.9
+SEC2076,2026-05-10,Failed Logins,Low,Email,Resolved,35.9
+SEC2077,2026-03-05,Suspicious Email,Medium,Cloud,Investigating,40.0
+SEC2078,2026-06-03,Suspicious Email,Low,Identity,Contained,22.2
+SEC2079,2026-02-28,Failed Logins,Critical,Cloud,Resolved,34.1
+SEC2080,2026-07-10,Phishing,Critical,Email,Resolved,8.4
+SEC2081,2026-10-15,Vulnerability,High,Email,Resolved,40.6
+SEC2082,2026-04-14,Access Anomaly,Critical,Cloud,Contained,19.1
+SEC2083,2026-05-24,Failed Logins,Medium,Network,Contained,3.9
+SEC2084,2026-11-04,Access Anomaly,Medium,Network,Resolved,35.0
+SEC2085,2026-11-27,Malware Alert,Medium,Email,Contained,12.4
+SEC2086,2026-03-20,Malware Alert,Low,Endpoint,Investigating,23.8
+SEC2087,2026-10-25,Access Anomaly,Critical,Cloud,Investigating,30.6
+SEC2088,2026-10-11,Vulnerability,High,Endpoint,Resolved,3.5
+SEC2089,2026-08-21,Failed Logins,High,Cloud,Contained,17.0
+SEC2090,2026-02-10,Suspicious Email,Critical,Email,Contained,17.8
+SEC2091,2026-05-03,Vulnerability,Low,Cloud,Investigating,24.4
+SEC2092,2026-08-19,Access Anomaly,Low,Identity,Investigating,31.4
+SEC2093,2026-06-20,Suspicious Email,Medium,Email,Resolved,5.1
+SEC2094,2026-06-23,Phishing,Medium,Email,Contained,34.0
+SEC2095,2026-08-17,Access Anomaly,Medium,Network,Resolved,44.1
+SEC2096,2026-07-14,Failed Logins,Low,Network,Contained,16.0
+SEC2097,2026-09-22,Suspicious Email,High,Network,Investigating,40.9
+SEC2098,2026-10-28,Malware Alert,High,Email,Investigating,31.9
+SEC2099,2026-06-10,Vulnerability,Critical,Endpoint,Investigating,34.1
+SEC2100,2026-02-10,Access Anomaly,Critical,Network,Contained,32.2
